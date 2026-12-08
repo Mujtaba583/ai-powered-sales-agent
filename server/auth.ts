@@ -1,7 +1,7 @@
 import crypto from 'crypto';
 import jwt from 'jsonwebtoken';
 import { NextFunction, Request, Response } from 'express';
-import { findUserById, UserRole } from './db';
+import { findUserById, UserRole } from './db.js';
 
 const JWT_ISSUER = 'ai-solar-sales-agent';
 const JWT_EXPIRES_IN = '7d';
