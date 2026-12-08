@@ -16,7 +16,7 @@ import {
   updateLeadById,
   updateUserRole,
   UserRole,
-} from './db';
+} from './db.js';
 import {
   AuthRequest,
   hashPassword,
@@ -25,7 +25,7 @@ import {
   requireCrmAccess,
   signAuthToken,
   verifyPassword,
-} from './auth';
+} from './auth.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
